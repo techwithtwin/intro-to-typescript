@@ -18,6 +18,10 @@ With Typescript you get some benefits that aren't there in JavaScript e.g
 
 The biggest advantage of TypeScript is **catching error at compile time rather than runtime.** e.g You can't use a variable that does not exist as well as you cant use a string in a mathematical calculations. Does that sound nice to you?
 
+TypeScript the developer is able to leave their intent on the page.
+
+This helps new developers to understand what is expected on.
+
 ### Applications of TypeScript
 
 TypeScript is used in most modern frameworks and big tech organizations.
@@ -40,7 +44,7 @@ My name is Bonface Maina and my personal brand is **TechWithTwin**, I'm a fullst
 
 ![Freelancing Pic](/img/techwithtwin.jpeg)
 
-Yeah that's me in 2023 Safaricom's DECODE event where I did a podcast with baze radio.
+Yeah that's me in 2023 Safaricom's DECODE event where I did a podcast with blaze radio.
 
 Catch up with me on social media! I'll be honest: I'm not great at responding at DMs. The best way to talk to me is just to tweet at me.
 
@@ -53,3 +57,8 @@ Catch up with me on social media! I'll be honest: I'm not great at responding at
 
 Okay, enough talk let's get started. Let's set our environment
 
+:::tip
+
+TypeScript **does not** run on the browser, So it needs to be transpiled to JavaScript.
+
+:::
